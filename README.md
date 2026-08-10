@@ -14,13 +14,21 @@ if the models accuracy on the log data drops below 80%.
 
 ### Structure 
 ├── api
+
 |    └── logs
+
 |    |    └──prediction_logs.json
+
 |    ├── Dockerfile
+
 |    ├── IMDB Dataset.csv
+
 |    ├── main.py
+
 |    ├── requirements.txt
+
 |    └── sentiment_model.pkl
+
 ├── monitoring
 |    └── logs
 |    |    └──prediction_logs.json
