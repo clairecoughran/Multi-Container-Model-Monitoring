@@ -30,16 +30,27 @@ if the models accuracy on the log data drops below 80%.
 |    └── sentiment_model.pkl
 
 ├── monitoring
+
 |    └── logs
+
 |    |    └──prediction_logs.json
+
 |    ├── Dockerfile
+
 |    ├── IMDB Dataset.csv
+
 |    ├── app.py
+
 |    ├── requirements.txt
+
 |    └── sentiment_model.pkl
+
 ├── Makefile
+
 ├── evaluate.py
+
 ├── test.json
+
 └── README.md
 
 
